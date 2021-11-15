@@ -35,6 +35,13 @@ Based on [Use Apple products on enterprise networks](https://support.apple.com/e
 * Apple School Manager
 * Schoolwork Roster service
 
+#### Apple Business Essentials device management
+
+* DEP enrollment server
+* MDM server
+* SCEP server
+* View and Manage Apps and Devices
+
 #### Software updates (macOS, iOS, and tvOS)
 
 * iOS updates
