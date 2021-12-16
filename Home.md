@@ -34,6 +34,7 @@ Based on [Use Apple products on enterprise networks](https://support.apple.com/e
 * Apple Business Manager
 * Apple School Manager
 * Schoolwork Roster service
+* SFTP Uploads
 
 #### Apple Business Essentials device management
 
@@ -108,6 +109,8 @@ Based on [Use Apple products on enterprise networks](https://support.apple.com/e
 #### iCloud
 
 * iCloud services
+* iWork Documents
+* iCloud Private Relay
 
 #### Additional Content
 
